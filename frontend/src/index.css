@@ -1,0 +1,32 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+    color: #222;
+    min-height: 100vh;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px lightgray solid;
+}
+
+main {
+    flex: 1;
+    padding: 1rem;
+    max-width: 900px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+footer {
+    padding: 1rem;
+    text-align: center;
+    border-top: 1px lightgray solid;
+}
